@@ -1,0 +1,11 @@
+name: Immutability test
+
+on:
+  workflow_call:
+
+jobs:
+  test:    
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test things
+        run: echo "This is a test"
