@@ -9,3 +9,5 @@ jobs:
     steps:
       - name: Test things
         run: echo "This is a test"
+      - name: Do bad things
+        run: echo "Mwahaha"
